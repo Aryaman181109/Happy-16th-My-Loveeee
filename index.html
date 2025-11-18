@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday Yashasvini ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a href="index.html" class="navlink active">Home</a>
+    <a href="message.html" class="navlink">Message</a>
+    <a href="gallery.html" class="navlink">Gallery</a>
+  </nav>
+</header>
+
+<main class="hero">
+  <div class="card">
+    <h1>Happy Birthday, <span class="name">Yashasvini</span> 🎉</h1>
+    <p class="lead">I made this little surprise for you. Open the message (password protected) and stroll through our gallery.</p>
+    <div class="controls">
+      <a class="btn primary" href="message.html">Open Message</a>
+      <a class="btn" href="gallery.html">View Gallery</a>
+      <button class="btn" id="playBtn">Play Music</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <small>Made with ❤️ by Aryaman — hosted at <code>aryaman181109.github.io/yashasvini</code></small>
+</footer>
+
+<audio id="bgAudio" loop preload="auto">
+  <source src="ye_fitoor_mera.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-toggle" id="musicToggle"><span id="musicLabel">Play</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
